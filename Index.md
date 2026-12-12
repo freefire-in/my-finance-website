@@ -21,9 +21,7 @@ My Finance is designed with an offline-first approach. Your financial records ar
 
 We do not intend to use your financial records for advertising.
 
-### Important Links
 
-- [Privacy Policy](privacy-policy)
-- [Contact Support](mailto:YOUR_SUPPORT_EMAIL)
+- [Contact Support](mailto:Idhirajtiwari@gmail.com)
 
 © 2026 My Finance. All rights reserved.
