@@ -65,5 +65,5 @@ This privacy policy may be updated as application features and data practices ch
 
 For privacy-related questions or support:
 
-**Developer:** My Finance  
-**Email:** YOUR_SUPPORT_EMAIL
+**Developer:** Dhiraj Tiwari  
+**Email:** IdhirajTiwari@gmail.com
